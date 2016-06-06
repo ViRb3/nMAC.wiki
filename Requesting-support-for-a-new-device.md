@@ -1,5 +1,5 @@
 
-There are 3 things I need in order to add support for a new device. Should you provide them to me, nMAC should soon work on your device.
+# There are 3 things I need in order to add support for a new device. Should you provide them to me, nMAC should soon work on your device.
 
 1. # Your device's name and model.
 1. **The location of your MAC file.** This is the trickiest point to find as it can completely vary by device. The file is usually stored under persistent, system partitions where it will stay unaltered across re-installs and resets.
