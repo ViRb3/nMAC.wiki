@@ -1,10 +1,10 @@
-If you have found the MAC layout information and know how to code in C#, you can create the device layout for nMAC yourself! I've tried my best to make the implementation as easy and fast as possible.
+If you know where your MAC file resides and you know how to code in C#, you can create the device layout for nMAC yourself! I've tried my best to make the implementation as easy and fast as possible.
 
 # Steps
-There is a base abstract class `DeviceModel`. It has a number of members that must be overridden to implement a new MAC layout.  
+There is a base abstract class `DeviceModel`. Its members must be overridden to implement a new MAC layout.  
 
 1. **Check if we support the MAC file found on the device**  
-Even if a user's device has its MAC file in the same location as your layout, the content might be different. Thus, it is very important that we match the whole file with what we have already tested.
+Even if we find a MAC file in our layout's location, the content might be different than what we expect. Thus, it is very important that we match the whole file to ensure it will be supported.
 
   `Regex FileSyntax` - Can be used in the methods below to match `string` content. User-added new lines and spaces should be tolerated by this regex.    
 
