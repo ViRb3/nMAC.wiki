@@ -4,7 +4,7 @@ If you know where your MAC file resides and you know how to code in C#, you can 
 There is a base abstract class `DeviceModel`. Its members must be overridden to implement a new MAC layout.  
 
 1. **Check if we support the MAC file found on the device**  
-Even if we find a MAC file in our layout's location, the content might be different than what we expect. Thus, it is very important that we match the whole file to ensure it will be supported.
+Even if we find a MAC file in our layout's location, the content might be different than what we expect. Thus, it is very important that we match the _whole_ file to ensure it will be supported.
 
   `Regex FileSyntax` - Can be used in the methods below to match `string` content. User-added new lines and spaces should be tolerated by this regex.    
 
